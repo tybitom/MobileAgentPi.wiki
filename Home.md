@@ -1,4 +1,5 @@
 Welcome to the MobileAgentPi wiki!
+The repository contains the code for Raspberry Pi Java application for a Mobile Agent.
 
 ### Connections:
 - with Arduino via USB cable 
